@@ -3,7 +3,7 @@
   "descripcion": "Hamburguesería · Villavicencio",
   "categorias": [
     {
-      "nombre": "Platos fuertes",
+      "nombre": "Comidas Rápidas",
       "icono": "🍔🌭",
       "items": [
         { "nombre": "La Vikinga", "descripcion": "Hamburguesa con Carne artesanal de 125g, Pan Brioche, Papa ripio, Vegetales, Queso, Tocineta y Salsas", "precio": 14000, "imagen": "hamburguesa" },
@@ -24,7 +24,7 @@
       "nombre": "Bebidas",
       "icono": "🥤",
       "items": [
-        { "nombre": "Coca-Cola", "descripcion": "250ml", "precio": 3000, "imagen": "coca-cola" },
+        { "nombre": "Gaseosa", "descripcion": "250ml", "precio": 3000, "imagen": "coca-cola" },
         { "nombre": "Gaseosa", "descripcion": "400ml", "precio": 5000, "imagen": "coca-cola" },
         { "nombre": "Agua", "descripcion": "600ml", "precio": 4000 },
         { "nombre": "Gaseosa", "descripcion": "1.5l", "precio": 8000, "imagen": "coca-cola" }
