@@ -1,0 +1,41 @@
+{
+  "restaurante": "Vikingos Buque",
+  "descripcion": "Hamburguesería · Villavicencio",
+  "categorias": [
+    {
+      "nombre": "Platos fuertes",
+      "icono": "🍔🌭",
+      "items": [
+        { "nombre": "La Vikinga", "descripcion": "Hamburguesa con Carne artesanal de 125g, Pan Brioche, Papa ripio, Vegetales, Queso, Tocineta y Salsas", "precio": 14000, "imagen": "hamburguesa" },
+        { "nombre": "Doble Vikinga", "descripcion": "Hamburguesa con dos Carnes artesanales de 125g, Pan Brioche, Papa ripio, Vegetales, Queso, Tocineta y Salsas", "precio": 22000, "imagen": "hamburguesa" },
+        { "nombre": "El Guerrero", "descripcion": "Perro Caliente con Salchicha americana, Pan Brioche, Cebolla, Papa ripio, Queso y Salsas", "precio": 12000, "imagen": "perro-caliente" }
+      ]
+    },
+    {
+      "nombre": "Combos",
+      "icono": "🍔🍟🥤",
+      "items": [
+        { "nombre": "Hamburguesa + Papas + Coca-Cola 250ml", "precio": 20000, "imagen": "hamburguesa" },
+        { "nombre": "Hamburguesa + Papas + Gaseosa 400ml", "precio": 22000, "imagen": "hamburguesa" },
+        { "nombre": "Perro Caliente + Papas + Gaseosa 400ml", "precio": 20000, "imagen": "perro-caliente" }
+      ]
+    },
+    {
+      "nombre": "Bebidas",
+      "icono": "🥤",
+      "items": [
+        { "nombre": "Coca-Cola", "descripcion": "250ml", "precio": 3000, "imagen": "coca-cola" },
+        { "nombre": "Gaseosa", "descripcion": "400ml", "precio": 5000, "imagen": "coca-cola" },
+        { "nombre": "Agua", "descripcion": "600ml", "precio": 4000 },
+        { "nombre": "Gaseosa", "descripcion": "1.5l", "precio": 8000, "imagen": "coca-cola" }
+      ]
+    },
+    {
+      "nombre": "Adicionales",
+      "icono": "🍟",
+      "items": [
+        { "nombre": "Porción de papas a la francesa", "precio": 5000, "imagen": "papas" }
+      ]
+    }
+  ]
+}
