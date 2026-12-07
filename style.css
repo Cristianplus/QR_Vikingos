@@ -1,0 +1,48 @@
+:root {
+  --naranja: #f0a030;
+  --vela: #f6f1ec;
+  --tenue: #cdbdb4;
+  --panel: rgba(18, 9, 6, .76);
+  --alto-nav: 3.4rem;
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--alto-nav) + .75rem); }
+body { font-family: Barlow, system-ui, sans-serif; color: var(--vela); line-height: 1.45; min-height: 100vh; background: #1a0d09; }
+/* Fondo tomado del ícono: café a la izquierda que se oscurece hasta negro */
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(100deg, #654337 0%, #3a231d 45%, #000 100%); }
+
+header { padding: 2rem 1.25rem 1rem; text-align: center; }
+h1 { font-family: "Pirata One", Georgia, serif; font-weight: 400; font-size: clamp(2.6rem, 12vw, 4rem); line-height: 1; color: var(--naranja); }
+#descripcion { color: var(--tenue); margin-top: .35rem; }
+
+nav { position: sticky; top: 0; z-index: 2; display: flex; gap: .3rem; overflow-x: auto; padding: .7rem .4rem; background: rgba(26, 13, 9, .92); border-bottom: 1px solid rgba(255,255,255,.1); }
+nav a:first-child { margin-left: auto; }
+nav a:last-child { margin-right: auto; }
+nav a { flex: none; padding: .4rem .5rem; border-radius: 6px; border: 1px solid rgba(255,255,255,.25); color: var(--vela); text-decoration: none; font-weight: 600; font-size: .86rem; white-space: nowrap; }
+nav a.activa { background: var(--naranja); border-color: var(--naranja); color: #1a0d09; }
+a:focus-visible { outline: 3px solid var(--vela); outline-offset: 2px; }
+
+main { max-width: 640px; margin: auto; padding: 0 1rem 2rem; }
+section { padding-top: 1.5rem; }
+h2 { font-family: "Pirata One", Georgia, serif; font-weight: 400; font-size: 2rem; margin-bottom: .6rem; text-shadow: 0 2px 6px rgba(0,0,0,.6); }
+h2 .icono { margin-left: .35rem; font-size: 1.6rem; }
+
+/* Cada plato: foto de fondo + panel de texto semitransparente */
+article { border-radius: 12px; margin-bottom: .9rem; overflow: hidden; background: var(--panel); }
+article.con-foto { background: var(--img) center / cover no-repeat; padding: 5.5rem .6rem .6rem; }
+.texto { background: var(--panel); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); border-radius: 8px; padding: .75rem .9rem; }
+article:not(.con-foto) .texto { background: none; backdrop-filter: none; }
+.linea { display: flex; align-items: baseline; gap: .5rem; }
+.linea h3 { font-size: 1.1rem; font-weight: 600; }
+.puntos { flex: 1; border-bottom: 2px dotted rgba(255,255,255,.35); transform: translateY(-.25em); min-width: 1rem; }
+.precio { font-weight: 600; color: var(--naranja); white-space: nowrap; }
+article p { color: var(--tenue); font-size: .92rem; margin-top: .15rem; max-width: 52ch; }
+.aviso { color: var(--tenue); padding-top: 1.5rem; }
+
+footer { text-align: center; padding: 1.5rem 1rem 2.5rem; background: rgba(0,0,0,.35); color: var(--tenue); font-size: .95rem; }
+.redes { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .6rem 1.1rem; }
+.redes a { display: inline-flex; align-items: center; gap: .4rem; color: var(--vela); text-decoration: none; font-weight: 600; }
+.redes svg { width: 1.3rem; height: 1.3rem; fill: currentColor; }
+.nota { font-size: .85rem; margin-top: 1rem; }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
