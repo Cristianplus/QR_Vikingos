@@ -15,7 +15,7 @@
       "nombre": "Combos",
       "icono": "🍔🍟🥤",
       "items": [
-        { "nombre": "Hamburguesa + Papas + Coca-Cola 250ml", "precio": 20000, "imagen": "hamburguesa" },
+        { "nombre": "Hamburguesa + Papas + Gaseosa 250ml", "precio": 20000, "imagen": "hamburguesa" },
         { "nombre": "Hamburguesa + Papas + Gaseosa 400ml", "precio": 22000, "imagen": "hamburguesa" },
         { "nombre": "Perro Caliente + Papas + Gaseosa 400ml", "precio": 20000, "imagen": "perro-caliente" }
       ]
